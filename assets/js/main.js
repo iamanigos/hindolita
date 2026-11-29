@@ -239,6 +239,33 @@
     startBg(); // works only where the browser already allows sound
   }
 
+  // Performance photos: small on the page, larger in a lightbox when clicked.
+  // Without JavaScript (or <dialog> support) the link simply opens the image.
+  var lightbox = document.getElementById('lightbox');
+  if (lightbox && typeof lightbox.showModal === 'function') {
+    var lbImg = lightbox.querySelector('.lightbox-img');
+    var lbCap = lightbox.querySelector('.lightbox-caption');
+    var lastLink = null;
+    document.querySelectorAll('.photo-zoom').forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+        var thumb = link.querySelector('img');
+        lastLink = link;
+        lbImg.src = link.getAttribute('href');
+        lbImg.alt = thumb ? thumb.alt : '';
+        lbCap.textContent = link.getAttribute('data-caption') || '';
+        lightbox.showModal();
+        lightbox.querySelector('.lightbox-close').focus();
+      });
+    });
+    // Any click (photo, backdrop or the close button) closes it; Escape works natively.
+    lightbox.addEventListener('click', function () { lightbox.close(); });
+    lightbox.addEventListener('close', function () {
+      lbImg.src = 'data:,';
+      if (lastLink) lastLink.focus();
+    });
+  }
+
   // Reveal-on-scroll
   var reveals = document.querySelectorAll('.reveal');
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

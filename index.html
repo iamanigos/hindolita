@@ -34,7 +34,7 @@
   <link rel="preload" as="image" href="assets/images/hero-960.webp"
         imagesrcset="assets/images/hero-640.webp 640w, assets/images/hero-960.webp 960w, assets/images/hero-1254.webp 1254w"
         imagesizes="(max-width: 850px) 92vw, 50vw">
-  <link rel="stylesheet" href="assets/css/style.css?v=31">
+  <link rel="stylesheet" href="assets/css/style.css?v=33">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -200,17 +200,53 @@
       <ul class="performances-list">
         <li class="performance has-photo">
           <figure class="performance-photo">
+            <a class="photo-zoom" href="assets/images/performance-tirandaaj-1395.webp" data-caption="16 September 2026 · 104th Birth Anniversary of Dhananjay Bhattacharyya" aria-label="View larger photo: 16 September 2026 · 104th Birth Anniversary of Dhananjay Bhattacharyya">
             <img src="assets/images/performance-tirandaaj-1395.webp"
                  srcset="assets/images/performance-tirandaaj-720.webp 720w, assets/images/performance-tirandaaj-1395.webp 1395w"
-                 sizes="(max-width: 850px) 92vw, 48vw"
+                 sizes="(max-width: 850px) 92vw, 320px"
                  width="1395" height="930" loading="lazy" decoding="async"
                  alt="Hindolita singing on stage with her eyes closed, seated at a harmonium with an open songbook, wearing glasses and an olive-green sari over a black blouse, with a brass lamp beside her">
+            </a>
           </figure>
           <div class="performance-text">
           <p class="performance-date"><time datetime="2026-09-16">16 September 2026</time></p>
           <p class="performance-event">104th Birth Anniversary of Dhananjay Bhattacharyya</p>
           <p class="performance-meta">Organised by Harmonika · Cultural &amp; Social Charitable Trust</p>
           <p class="performance-song">Sang <a href="https://www.youtube.com/watch?v=hcteg4pIAro" target="_blank" rel="noopener"><em>Ke Tirandaaj Ei Duniyay</em><span class="visually-hidden"> (watch on YouTube, opens in a new tab)</span> <span class="ext" aria-hidden="true">↗</span></a>, which Dhananjay Bhattacharyya himself sang in the Bengali classic motion picture <em>Saheb Bibi Golam</em> (1956)</p>
+          </div>
+        </li>
+        <li class="performance has-photo">
+          <figure class="performance-photo">
+            <a class="photo-zoom" href="assets/images/performance-kabiguru-1400.webp" data-caption="13 August 2025 · Kabiguru Smarane 2025, Kolkata" aria-label="View larger photo: 13 August 2025 · Kabiguru Smarane 2025, Kolkata">
+            <img src="assets/images/performance-kabiguru-1400.webp"
+                 srcset="assets/images/performance-kabiguru-720.webp 720w, assets/images/performance-kabiguru-1400.webp 1400w"
+                 sizes="(max-width: 850px) 92vw, 320px"
+                 width="1400" height="933" loading="lazy" decoding="async"
+                 alt="Hindolita singing at a harmonium at the centre of a stage, accompanied by musicians on tabla, keyboards and guitar, in front of banners showing Rabindranath Tagore and the title Kabiguru Smarane">
+            </a>
+          </figure>
+          <div class="performance-text">
+          <p class="performance-date"><time datetime="2025-08-13">13 August 2025</time> · Kolkata</p>
+          <p class="performance-event"><span lang="bn">কবিগুরু স্মরণে ২০২৫</span> · Kabiguru Smarane 2025</p>
+          <p class="performance-meta">Organised by the Department of Information &amp; Cultural Affairs, Government of West Bengal</p>
+          <p class="performance-song">A prestigious six-day cultural programme commemorating Rabindranath Tagore, where she performed with a live ensemble of musicians</p>
+          </div>
+        </li>
+        <li class="performance has-photo">
+          <figure class="performance-photo">
+            <a class="photo-zoom" href="assets/images/performance-rajbhavan-1400.webp" data-caption="20 June 2024 · West Bengal State Foundation Day, Raj Bhavan, Hyderabad" aria-label="View larger photo: 20 June 2024 · West Bengal State Foundation Day, Raj Bhavan, Hyderabad">
+            <img src="assets/images/performance-rajbhavan-1400.webp"
+                 srcset="assets/images/performance-rajbhavan-720.webp 720w, assets/images/performance-rajbhavan-1400.webp 1400w"
+                 sizes="(max-width: 850px) 92vw, 320px"
+                 width="1400" height="933" loading="lazy" decoding="async"
+                 alt="Hindolita singing at a harmonium, seated on a stage with tabla, percussion and string accompanists, beneath a banner reading Raj Bhavan, Telangana, Commemoration of West Bengal State Foundation Day, 20th June 2024">
+            </a>
+          </figure>
+          <div class="performance-text">
+          <p class="performance-date"><time datetime="2024-06-20">20 June 2024</time> · Hyderabad</p>
+          <p class="performance-event">West Bengal State Foundation Day</p>
+          <p class="performance-meta">Raj Bhavan, Telangana · Ek Bharat Shreshtha Bharat</p>
+          <p class="performance-song">Celebrations at Raj Bhavan, Hyderabad, with the Hon’ble Governor of Telangana, Jharkhand &amp; Lt. Governor of Puducherry as Chief Guest. Hosted under the Ek Bharat Shreshtha Bharat programme to promote cultural exchange between states.</p>
           </div>
         </li>
       </ul>
@@ -362,6 +398,16 @@
 </footer>
 
 <!-- Background music: starts on the visitor's first tap/click (browsers block sound before that). -->
+<dialog class="lightbox" id="lightbox" aria-label="Photo">
+  <button class="lightbox-close" type="button" aria-label="Close photo">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <figure class="lightbox-figure">
+    <img class="lightbox-img" src="data:," alt="">
+    <figcaption class="lightbox-caption"></figcaption>
+  </figure>
+</dialog>
+
 <audio id="bgMusic" src="assets/music/background-jog.m4a" loop preload="none"></audio>
 <button class="bg-music is-waiting is-new" id="bgMusicBtn" type="button" aria-pressed="false" aria-label="Play background music">
   <span class="bg-music-label"><span class="bg-label-new">Tap for music</span></span>
@@ -372,6 +418,6 @@
   </span>
 </button>
 
-<script src="assets/js/main.js?v=5" defer></script>
+<script src="assets/js/main.js?v=6" defer></script>
 </body>
 </html>
