@@ -35,7 +35,7 @@ The page is a single scroll, with sections that alternate between light and dark
 | 5 | **The Performer** | charcoal | Live concert photo, stage photo, *"A graceful voice and captivating stage presence."*, and a list of notable performances |
 | 6 | **Music**: *Music, in moments.* | beige | Two recordings in custom dark-brown audio players |
 | 7 | **A musical journey** | aubergine | Seven traditions, from Ghazal to Indian folk |
-| 8 | **Bio & Press Kit** | ivory | Download links for her one-page bio (PDF) and press kit (ZIP) |
+| 8 | **Bio & Press Kit** | ivory | Download links for her one-page bio (PDF), resume (PDF) and press kit (ZIP) |
 | 9 | **Contact** | maroon | Email, phone, Instagram, Facebook |
 
 **Small touches:**
@@ -145,7 +145,7 @@ To find a song's length on a Mac, run `afinfo assets/music/your-song.mp3 | grep 
 Replace `assets/music/background-jog.m4a` with another short loop under the same name, or update the `<audio id="bgMusic">` line near the end of `index.html`. Loops of 30–90 seconds work best. The volume is set by `BG_VOLUME` in `main.js`.
 
 ### 📄 Update the bio or press kit
-Replace `assets/downloads/hindolita-chakraborty-bio.pdf` or `hindolita-chakraborty-press-kit.zip`, keeping the same file names.
+Replace `assets/downloads/hindolita-chakraborty-bio.pdf`, `HindolitaChakrabortyResume.pdf` or `hindolita-chakraborty-press-kit.zip`, keeping the same file names.
 
 ### 📇 Update contact details
 They're in the Contact section of `index.html`. Each detail appears twice, in the link (`mailto:`, `tel:`, `https://…`) and in the visible text, so update both.
