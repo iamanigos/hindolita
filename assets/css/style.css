@@ -316,6 +316,21 @@ h2 { font: 400 clamp(42px, 5.4vw, 72px)/1.02 var(--serif); letter-spacing: -.05e
 .performance-song a:hover { text-decoration-color: var(--dark-accent); }
 .performance-song .ext { font: normal 13px var(--sans); color: var(--dark-accent); }
 
+/* Classes */
+.classes { background: var(--paper2); }
+.classes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 clamp(28px, 4vw, 60px); border-top: 1px solid var(--line); }
+.class-card { padding: 34px 0 38px; border-bottom: 1px solid var(--line); }
+.class-no { font: italic 22px var(--serif); color: var(--accent); }
+.class-card h3 { font: 400 27px/1.2 var(--serif); letter-spacing: -.02em; margin: 14px 0 12px; }
+.class-card p { font: 17px/1.7 var(--serif); color: var(--muted); margin: 0; }
+.class-card strong { font-weight: 400; color: var(--ink); }
+.classes-cta { display: flex; flex-wrap: wrap; gap: 18px 56px; margin-top: 44px; }
+.classes-cta .press-link:hover span { transform: translateX(4px); }
+@media (max-width: 850px) {
+  .classes-grid { grid-template-columns: 1fr; }
+  .class-card { padding: 28px 0 30px; }
+}
+
 /* Bio & Press Kit */
 .press { background: var(--paper); }
 .press-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 9vw; align-items: end; }

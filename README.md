@@ -35,8 +35,9 @@ The page is a single scroll, with sections that alternate between light and dark
 | 5 | **The Performer** | charcoal | Live concert photo, stage photo, *"A graceful voice and captivating stage presence."*, and a list of notable performances |
 | 6 | **Music**: *Music, in moments.* | beige | A live video and two recordings, all with the same dark-brown player controls |
 | 7 | **A musical journey** | aubergine | Seven traditions, from Ghazal to Indian folk |
-| 8 | **Bio & Press Kit** | ivory | Download links for her one-page bio (PDF), resume (PDF) and press kit (ZIP) |
-| 9 | **Contact** | maroon | Email, phone, Instagram, Facebook |
+| 8 | **Classes** | champagne | What students learn, who the classes are for, the four Hyderabad areas plus online, and enquiry links |
+| 9 | **Bio & Press Kit** | ivory | Download links for her one-page bio (PDF), resume (PDF) and press kit (ZIP) |
+| 10 | **Contact** | maroon | Email, phone, Instagram, Facebook |
 
 **Small touches:**
 - 🪕 **Tanpura menu icon** on phones. It sways gently every few seconds.
@@ -59,7 +60,7 @@ All colours are CSS variables at the top of [`assets/css/style.css`](assets/css/
 | Variable | Colour | Used for |
 |---|---|---|
 | `--paper` | `#f4f0e8` | Ivory sections |
-| `--paper2` / `--paper3` | `#ebe5da` / `#e9e3d8` | Champagne (Voyage) / beige (Music) sections |
+| `--paper2` / `--paper3` | `#ebe5da` / `#e9e3d8` | Champagne (Voyage, Classes) / beige (Music) sections |
 | `--choc` | `#2c2019` | About section |
 | `--dark` | `#292923` | Performer section |
 | `--plum` | `#2a2130` | Journey section |
@@ -76,6 +77,8 @@ Text colours were chosen to meet the WCAG contrast guidelines on every backgroun
 index.html                  The whole page: all text lives here
 CNAME                       Custom domain for GitHub Pages (don't delete)
 .nojekyll                   Tells GitHub Pages to serve files as-is
+404.html                    Themed "page not found" page (GitHub Pages serves it automatically)
+robots.txt, sitemap.xml     Help search engines find the site; update <lastmod> in sitemap.xml after big changes
 
 assets/
   css/style.css             All styling (colours and fonts at the top)
@@ -114,6 +117,8 @@ VS Code's **Live Server** extension works too: right-click `index.html` → *Ope
 
 ### ✏️ Change text
 All words on the site are in [`index.html`](index.html), and each section is marked with a comment like `<!-- ===== THE ROOTS ===== -->`. Edit the text, save and refresh.
+
+If you change her email, phone, social links or class areas, also update the **structured data** block (`<script type="application/ld+json">`) just before `</head>` in `index.html`. Search engines read her details from there.
 
 ### 🎨 Changed CSS or JavaScript? Bump the version number
 Near the top and bottom of `index.html`, the stylesheet and script are loaded with version numbers:

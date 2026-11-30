@@ -34,8 +34,57 @@
   <link rel="preload" as="image" href="assets/images/hero-960.webp"
         imagesrcset="assets/images/hero-640.webp 640w, assets/images/hero-960.webp 960w, assets/images/hero-1254.webp 1254w"
         imagesizes="(max-width: 850px) 92vw, 50vw">
-  <link rel="stylesheet" href="assets/css/style.css?v=43">
+  <link rel="stylesheet" href="assets/css/style.css?v=44">
   <script>document.documentElement.classList.add('js');</script>
+  <!-- Structured data for search engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://raginibyhindolita.com/#person",
+        "name": "Hindolita Chakraborty",
+        "url": "https://raginibyhindolita.com/",
+        "image": "https://raginibyhindolita.com/assets/images/og-image.jpg",
+        "jobTitle": ["Vocalist", "Music Educator"],
+        "description": "Accomplished vocalist, captivating performer and dedicated music educator, celebrating and nurturing the rich musical traditions of Bengal and India.",
+        "email": "mailto:raaginimusical@gmail.com",
+        "telephone": "+91-70135-01324",
+        "knowsAbout": ["Hindustani classical music", "Ghazal", "Thumri", "Rabindrasangeet", "Nazrulgeeti", "Indian folk music"],
+        "worksFor": { "@id": "https://raginibyhindolita.com/#academy" },
+        "sameAs": [
+          "https://www.instagram.com/raaginibyhindolita/",
+          "https://www.facebook.com/hindolita.chakraborty",
+          "https://www.youtube.com/@hindolita.chakraborty"
+        ]
+      },
+      {
+        "@type": "EducationalOrganization",
+        "@id": "https://raginibyhindolita.com/#academy",
+        "name": "Raagini Musical Academy",
+        "url": "https://raginibyhindolita.com/#classes",
+        "founder": { "@id": "https://raginibyhindolita.com/#person" },
+        "description": "Vocal lessons for children and adult learners, online and offline.",
+        "email": "mailto:raaginimusical@gmail.com",
+        "telephone": "+91-70135-01324",
+        "areaServed": [
+          { "@type": "Place", "name": "Kondapur, Hyderabad" },
+          { "@type": "Place", "name": "Gachibowli, Hyderabad" },
+          { "@type": "Place", "name": "Gajularamaram, Hyderabad" },
+          { "@type": "Place", "name": "Kukatpally, Hyderabad" }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://raginibyhindolita.com/#website",
+        "url": "https://raginibyhindolita.com/",
+        "name": "Hindolita Chakraborty",
+        "publisher": { "@id": "https://raginibyhindolita.com/#person" }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -53,6 +102,7 @@
     <a href="#performer">Performer</a>
     <a href="#music">Music</a>
     <a href="#journey">Journey</a>
+    <a href="#classes">Classes</a>
     <a href="#press">Press</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -383,6 +433,35 @@
         <li class="journey-item"><span class="journey-no" aria-hidden="true">06</span><div><h3>Nazrulgeeti</h3><p>The emotional intensity, lyrical beauty and melodic diversity of Kazi Nazrul Islam — deeply Bengali, yet universal in its appeal.</p></div></li>
         <li class="journey-item"><span class="journey-no" aria-hidden="true">07</span><div><h3>Indian folk</h3><p>Simplicity, spontaneity and the stories of communities and landscapes, carried through melodies that have travelled across time.</p></div></li>
       </ol>
+    </div>
+  </section>
+
+  <!-- ===================== CLASSES ===================== -->
+  <section class="section classes" id="classes" aria-labelledby="classes-title">
+    <div class="section-head reveal">
+      <div><p class="eyebrow">Learn with Hindolita</p><h2 id="classes-title">Classes.</h2></div>
+      <p class="section-intro">Vocal lessons for children and adult learners at Raagini Musical Academy — online and offline.</p>
+    </div>
+    <div class="classes-grid reveal">
+      <div class="class-card">
+        <span class="class-no" aria-hidden="true">01</span>
+        <h3>What you will learn</h3>
+        <p>Foundational vocal exercises, swaras and alankars, pitch and rhythm, voice culture and breathing, and musical expression — built step by step, at each student’s pace.</p>
+      </div>
+      <div class="class-card">
+        <span class="class-no" aria-hidden="true">02</span>
+        <h3>Who it is for</h3>
+        <p>Children and adult learners, in individual and group lessons, with each lesson planned around the student’s age, experience and musical interests.</p>
+      </div>
+      <div class="class-card">
+        <span class="class-no" aria-hidden="true">03</span>
+        <h3>Where</h3>
+        <p>In person in <strong>Kondapur</strong>, <strong>Gachibowli</strong>, <strong>Gajularamaram</strong> and <strong>Kukatpally</strong>, Hyderabad — and online, wherever you are.</p>
+      </div>
+    </div>
+    <div class="classes-cta reveal">
+      <a class="press-link" href="mailto:raaginimusical@gmail.com?subject=Enquiry%20about%20music%20classes">Enquire about classes <span aria-hidden="true">→</span></a>
+      <a class="press-link" href="tel:+917013501324">Call +91 70135 01324 <span aria-hidden="true">→</span></a>
     </div>
   </section>
 
