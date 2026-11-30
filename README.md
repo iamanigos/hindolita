@@ -33,7 +33,7 @@ The page is a single scroll, with sections that alternate between light and dark
 | 3 | **The Roots** | ivory | Childhood and present-day photos with her parents and first gurus |
 | 4 | **The Voyage** | champagne | Her gurus Pt. Ajoy Chakraborty and Pt. Dwijen Bhattacharya, in round portraits |
 | 5 | **The Performer** | charcoal | Live concert photo, stage photo, *"A graceful voice and captivating stage presence."*, and a list of notable performances |
-| 6 | **Music**: *Music, in moments.* | beige | Two recordings in custom dark-brown audio players |
+| 6 | **Music**: *Music, in moments.* | beige | A live video and two recordings, all with the same dark-brown player controls |
 | 7 | **A musical journey** | aubergine | Seven traditions, from Ghazal to Indian folk |
 | 8 | **Bio & Press Kit** | ivory | Download links for her one-page bio (PDF), resume (PDF) and press kit (ZIP) |
 | 9 | **Contact** | maroon | Email, phone, Instagram, Facebook |
@@ -84,6 +84,7 @@ assets/
     upbringing/             Original family photos (source files)
     performer/              Original stage photos (source files)
   music/                    MP3 recordings + background loop
+  video/                    Live performance video (H.264 MP4, ~2 Mbps) and its poster frame
   downloads/                Bio PDF and press-kit ZIP linked from the Bio & Press Kit section
 
 images/                     Original photographs & artwork, kept for safekeeping

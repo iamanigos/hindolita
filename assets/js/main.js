@@ -48,8 +48,8 @@
     return m + ':' + (s < 10 ? '0' : '') + s;
   }
   var players = [];
-  document.querySelectorAll('.audio-player').forEach(function (player) {
-    var audio = player.querySelector('audio');
+  document.querySelectorAll('.audio-player, .video-player').forEach(function (player) {
+    var audio = player.querySelector('audio, video');
     var playBtn = player.querySelector('.ap-play');
     var muteBtn = player.querySelector('.ap-mute');
     var seek = player.querySelector('.ap-seek');
@@ -124,6 +124,30 @@
     audio.addEventListener('pause', function () { setPlaying(false); });
     audio.addEventListener('ended', function () { setPlaying(false); audio.currentTime = 0; paint(); });
     paint();
+
+    // Video extras: click the picture (or the big button) to play/pause; full-screen button.
+    if (audio.tagName === 'VIDEO') {
+      var screen = player.querySelector('.vp-screen');
+      var full = player.querySelector('.vp-full');
+      var toggle = function () { playBtn.click(); };
+      audio.addEventListener('click', toggle);
+      // Controls sit on the picture; hide them after a few still seconds of playback.
+      var idleTimer = null;
+      var wake = function () {
+        player.classList.remove('is-idle');
+        clearTimeout(idleTimer);
+        if (!audio.paused) idleTimer = setTimeout(function () { player.classList.add('is-idle'); }, 2500);
+      };
+      ['pointermove', 'pointerdown', 'focusin', 'keydown'].forEach(function (t) { screen.addEventListener(t, wake); });
+      audio.addEventListener('play', wake);
+      audio.addEventListener('pause', wake);
+      if (full) full.addEventListener('click', function () {
+        var el = screen || audio;
+        if (document.fullscreenElement) { document.exitFullscreen(); }
+        else if (el.requestFullscreen) { el.requestFullscreen(); }
+        else if (audio.webkitEnterFullscreen) { audio.webkitEnterFullscreen(); } // iPhone
+      });
+    }
   });
 
   // Background music: loops softly; starts on the first tap/click/key press

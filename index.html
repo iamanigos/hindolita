@@ -34,7 +34,7 @@
   <link rel="preload" as="image" href="assets/images/hero-960.webp"
         imagesrcset="assets/images/hero-640.webp 640w, assets/images/hero-960.webp 960w, assets/images/hero-1254.webp 1254w"
         imagesizes="(max-width: 850px) 92vw, 50vw">
-  <link rel="stylesheet" href="assets/css/style.css?v=33">
+  <link rel="stylesheet" href="assets/css/style.css?v=40">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -92,7 +92,7 @@
            alt="Portrait of Hindolita Chakraborty with curly hair and glasses resting on her head, wearing a pale green floral top, in front of wooden panelling">
     </figure>
     <div class="about-copy reveal">
-      <p class="eyebrow">A little about me</p>
+      <p class="eyebrow">About Hindolita</p>
       <h2 id="about-title">Music is a way<br>of being.</h2>
       <p>There are voices that sing melodies, and then there are voices that breathe life into poetry, tradition and emotion. Hindolita Chakraborty’s musical world belongs to the latter — a space where music transcends notes and becomes an intimate expression of the human spirit.</p>
       <p>Rooted in the rich musical heritage of Bengal and inspired by the timeless traditions of Indian music, her artistic interests embrace a beautiful spectrum — from the expressive depth of ghazal and thumri and the lyrical richness of semi-classical and Ragpradhan songs, to fusion, the soulful traditions of Rabindrasangeet and Nazrulgeeti, the intricate melodic landscapes of Indian classical music and the earthy charm of Indian folk music.</p>
@@ -278,6 +278,40 @@
     <!-- To add another song: put the MP3 in assets/music/, then copy one <article class="track">
          and change the title, caption, file path and duration. -->
     <div class="tracks">
+      <!-- Live video: H.264 MP4 in assets/video/, with a poster frame. Uses the same controls as the audio players. -->
+      <article class="track track--video reveal">
+        <div class="track-info">
+          <h3 class="track-title">Rasm-e-Ulfat Ko Nibhaye</h3>
+          <p class="music-caption">Ghazal · Live</p>
+        </div>
+        <div class="video-player">
+          <div class="vp-screen">
+            <video controls playsinline preload="none" width="960" height="676"
+                   poster="assets/video/rasm-e-ulfat-poster.webp"
+                   src="assets/video/rasm-e-ulfat.mp4"
+                   aria-label="Video: Hindolita singing Rasm-e-Ulfat Ko Nibhaye live, seated at a harmonium with accompanists, in front of a starry stage backdrop"></video>
+            <div class="vp-bar">
+              <button class="ap-play" type="button" aria-label="Play Rasm-e-Ulfat Ko Nibhaye">
+                <svg class="ap-icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13l11-6.5z"/></svg>
+                <svg class="ap-icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+              </button>
+              <span class="ap-time"><span class="ap-current">0:00</span> / <span class="ap-duration">1:17</span></span>
+              <input class="ap-seek" type="range" min="0" max="77" step="0.1" value="0" aria-label="Seek — Rasm-e-Ulfat Ko Nibhaye">
+              <div class="ap-vol">
+                <button class="ap-mute" type="button" aria-label="Mute">
+                  <svg class="ap-icon-vol" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 5.5 6.5 9.5H3.5v5h3l4.5 4z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.5a8 8 0 0 1 0 11"/></svg>
+                  <svg class="ap-icon-muted" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 5.5 6.5 9.5H3.5v5h3l4.5 4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg>
+                </button>
+                <input class="ap-volume" type="range" min="0" max="1" step="0.05" value="1" aria-label="Volume">
+              </div>
+              <button class="vp-full" type="button" aria-label="Full screen">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <p class="video-note">Live at Sur-O-Dhwani Foundation, Hyderabad, during Gazal Evening · Durgotsav 2026 at Gachibowli Stadium. A timeless classic composed by the legendary music director Madan Mohan and originally sung by Lata Mangeshkar for the 1973 Hindi film <em>Dil Ki Rahen</em>.</p>
+      </article>
       <article class="track reveal">
         <div class="track-info">
           <h3 class="track-title">Bhavani Dayani</h3>
@@ -438,6 +472,6 @@
   </span>
 </button>
 
-<script src="assets/js/main.js?v=6" defer></script>
+<script src="assets/js/main.js?v=8" defer></script>
 </body>
 </html>
