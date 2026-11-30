@@ -35,7 +35,7 @@ The page is a single scroll, with sections that alternate between light and dark
 | 5 | **The Performer** | charcoal | Live concert photo, stage photo, *"A graceful voice and captivating stage presence."*, and a list of notable performances |
 | 6 | **Music**: *Music, in moments.* | beige | A live video and two recordings, all with the same dark-brown player controls |
 | 7 | **A musical journey** | aubergine | Seven traditions, from Ghazal to Indian folk |
-| 8 | **Classes** | warm champagne `#f0e4d4` (the school poster's paper is set to exactly this colour) | The Ragini School of Music poster, what students learn, who the classes are for, the four Hyderabad areas plus online, and WhatsApp / call links |
+| 8 | **Classes** | deep chocolate `#2c1a1a` with champagne gold (the school logo's background is set to exactly this colour) | The Ragini School of Music poster, what students learn, who the classes are for, the four Hyderabad areas plus online, and WhatsApp / call links |
 | 9 | **Bio & Press Kit** | ivory | Download links for her one-page bio (PDF), resume (PDF) and press kit (ZIP) |
 | 10 | **Contact** | maroon | Email, phone, Instagram, Facebook |
 

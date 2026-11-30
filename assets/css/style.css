@@ -316,14 +316,14 @@ h2 { font: 400 clamp(42px, 5.4vw, 72px)/1.02 var(--serif); letter-spacing: -.05e
 .performance-song a:hover { text-decoration-color: var(--dark-accent); }
 .performance-song .ext { font: normal 13px var(--sans); color: var(--dark-accent); }
 
-/* Classes: warm parchment and bronze, sampled from the Ragini School of Music poster (its paper is set to exactly --cl-bg) */
+/* Classes: deep chocolate and champagne gold, from the Ragini School of Music logo (its background is set to exactly --cl-bg) */
 .classes {
-  --cl-bg: #f0e4d4; --cl-gold: #8a5124; --cl-text: #5b3417; --cl-muted: #6e4b2f; --cl-line: rgba(91, 52, 23, .2);
+  --cl-bg: #2c1a1a; --cl-gold: #e2bd84; --cl-text: #f4e6cc; --cl-muted: #cdb8a0; --cl-line: rgba(226, 189, 132, .2);
   background: var(--cl-bg); color: var(--cl-text);
 }
 .classes .eyebrow, .classes .class-no { color: var(--cl-gold); }
 .classes .section-intro { color: var(--cl-muted); }
-.classes :focus-visible { outline-color: var(--cl-text); }
+.classes :focus-visible { outline-color: var(--cl-gold); }
 .classes-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
 .classes-poster { margin: 0 0 0 -4vw; justify-self: center; width: calc(100% + 4vw); max-width: 680px; }
 .classes-poster img { display: block; width: 100%; height: auto; }
