@@ -316,19 +316,32 @@ h2 { font: 400 clamp(42px, 5.4vw, 72px)/1.02 var(--serif); letter-spacing: -.05e
 .performance-song a:hover { text-decoration-color: var(--dark-accent); }
 .performance-song .ext { font: normal 13px var(--sans); color: var(--dark-accent); }
 
-/* Classes */
-.classes { background: var(--paper2); }
-.classes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 clamp(28px, 4vw, 60px); border-top: 1px solid var(--line); }
-.class-card { padding: 34px 0 38px; border-bottom: 1px solid var(--line); }
-.class-no { font: italic 22px var(--serif); color: var(--accent); }
-.class-card h3 { font: 400 27px/1.2 var(--serif); letter-spacing: -.02em; margin: 14px 0 12px; }
-.class-card p { font: 17px/1.7 var(--serif); color: var(--muted); margin: 0; }
-.class-card strong { font-weight: 400; color: var(--ink); }
-.classes-cta { display: flex; flex-wrap: wrap; gap: 18px 56px; margin-top: 44px; }
+/* Classes: dark maroon, matched to the Ragini School of Music poster so its edges disappear */
+.classes {
+  --cl-bg: #110101; --cl-gold: #d9b57c; --cl-text: #f4ece0; --cl-muted: #c9b8a8; --cl-line: rgba(217, 181, 124, .2);
+  background: var(--cl-bg); color: var(--cl-text);
+}
+.classes .eyebrow, .classes .class-no { color: var(--cl-gold); }
+.classes .section-intro { color: var(--cl-muted); }
+.classes :focus-visible { outline-color: var(--cl-gold); }
+.classes-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
+.classes-poster { margin: 0 0 0 -4vw; justify-self: center; width: calc(100% + 4vw); max-width: 680px; }
+.classes-poster img { display: block; width: 100%; height: auto; }
+.classes-grid { border-top: 1px solid var(--cl-line); }
+.class-card { padding: 28px 0 30px; border-bottom: 1px solid var(--cl-line); display: grid; grid-template-columns: 54px 1fr; column-gap: 20px; }
+.class-no { font: italic 22px var(--serif); grid-row: span 2; }
+.class-card h3 { font: 400 27px/1.2 var(--serif); letter-spacing: -.02em; margin: 0 0 10px; }
+.class-card p { font: 17px/1.7 var(--serif); color: var(--cl-muted); margin: 0; }
+.class-card strong { font-weight: 400; color: var(--cl-text); }
+.classes-cta { display: flex; flex-wrap: wrap; gap: 18px 56px; margin-top: 40px; }
+.classes .press-link { color: var(--cl-text); }
+.classes .press-link span { color: var(--cl-gold); }
+.classes .press-link:hover { color: var(--cl-gold); }
 .classes-cta .press-link:hover span { transform: translateX(4px); }
 @media (max-width: 850px) {
-  .classes-grid { grid-template-columns: 1fr; }
-  .class-card { padding: 28px 0 30px; }
+  .classes-body { grid-template-columns: 1fr; gap: 8px; }
+  .classes-poster { margin: 0 calc(-1 * clamp(22px, 10vw, 160px)); width: auto; max-width: none; justify-self: stretch; }
+  .class-card { grid-template-columns: 40px 1fr; column-gap: 14px; padding: 24px 0 26px; }
 }
 
 /* Bio & Press Kit */

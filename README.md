@@ -35,7 +35,7 @@ The page is a single scroll, with sections that alternate between light and dark
 | 5 | **The Performer** | charcoal | Live concert photo, stage photo, *"A graceful voice and captivating stage presence."*, and a list of notable performances |
 | 6 | **Music**: *Music, in moments.* | beige | A live video and two recordings, all with the same dark-brown player controls |
 | 7 | **A musical journey** | aubergine | Seven traditions, from Ghazal to Indian folk |
-| 8 | **Classes** | champagne | What students learn, who the classes are for, the four Hyderabad areas plus online, and enquiry links |
+| 8 | **Classes** | deep maroon (matched to the school poster) | The Ragini School of Music poster, what students learn, who the classes are for, the four Hyderabad areas plus online, and WhatsApp / call links |
 | 9 | **Bio & Press Kit** | ivory | Download links for her one-page bio (PDF), resume (PDF) and press kit (ZIP) |
 | 10 | **Contact** | maroon | Email, phone, Instagram, Facebook |
 
@@ -60,7 +60,7 @@ All colours are CSS variables at the top of [`assets/css/style.css`](assets/css/
 | Variable | Colour | Used for |
 |---|---|---|
 | `--paper` | `#f4f0e8` | Ivory sections |
-| `--paper2` / `--paper3` | `#ebe5da` / `#e9e3d8` | Champagne (Voyage, Classes) / beige (Music) sections |
+| `--paper2` / `--paper3` | `#ebe5da` / `#e9e3d8` | Champagne (Voyage) / beige (Music) sections |
 | `--choc` | `#2c2019` | About section |
 | `--dark` | `#292923` | Performer section |
 | `--plum` | `#2a2130` | Journey section |
