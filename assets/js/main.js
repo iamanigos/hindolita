@@ -152,7 +152,6 @@
 
   // Background music: loops softly; starts on the first tap/click/key press
   // (browsers block sound before any interaction). The visitor's choice is remembered.
-  var pauseBgForEmbed = function () {}; // set below when background music exists
   var bg = document.getElementById('bgMusic');
   var bgBtn = document.getElementById('bgMusicBtn');
   if (bg && bgBtn) {
@@ -254,9 +253,6 @@
       a.addEventListener('ended', maybeResume);
     });
 
-    // An embedded video (Instagram) can't report when it plays, so step aside as soon as it's opened.
-    pauseBgForEmbed = function () { pausedForTrack = true; if (!bg.paused) stopBg(300); };
-
     // Pause while the tab is hidden.
     document.addEventListener('visibilitychange', function () {
       if (document.hidden) { if (!bg.paused) { clearInterval(fadeTimer); bg.pause(); } }
@@ -293,36 +289,6 @@
       if (lastLink) lastLink.focus();
     });
   }
-
-  // Instagram reel: swap the themed preview for Instagram's player on click.
-  document.querySelectorAll('.ig-embed').forEach(function (box) {
-    var facade = box.querySelector('.ig-facade');
-    if (!facade) return;
-    facade.addEventListener('click', function () {
-      players.forEach(function (a) { a.pause(); });
-      pauseBgForEmbed();
-      var frame = document.createElement('iframe');
-      frame.className = 'ig-frame';
-      frame.src = box.getAttribute('data-embed');
-      frame.title = 'Instagram reel: Rasm-e-Ulfat Ko Nibhaye, sung live by Hindolita Chakraborty';
-      frame.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
-      frame.setAttribute('allowfullscreen', '');
-      frame.addEventListener('error', function () { box.classList.add('is-error'); });
-      facade.replaceWith(frame);
-      frame.focus();
-    });
-  });
-  // Instagram's player reports its height; use it so the card isn't cropped or padded.
-  window.addEventListener('message', function (e) {
-    if (!/^https:\/\/www\.instagram\.com$/.test(e.origin)) return;
-    var data = e.data;
-    try { if (typeof data === 'string') data = JSON.parse(data); } catch (err) { return; }
-    if (data && data.type === 'MEASURE' && data.details && data.details.height) {
-      document.querySelectorAll('.ig-frame').forEach(function (f) {
-        if (f.contentWindow === e.source) f.style.height = Math.ceil(data.details.height) + 'px';
-      });
-    }
-  });
 
   // Reveal-on-scroll
   var reveals = document.querySelectorAll('.reveal');
