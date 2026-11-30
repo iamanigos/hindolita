@@ -33,7 +33,7 @@ The page is a single scroll, with sections that alternate between light and dark
 | 3 | **The Roots** | ivory | Childhood and present-day photos with her parents and first gurus |
 | 4 | **The Voyage** | champagne | Her gurus Pt. Ajoy Chakraborty and Pt. Dwijen Bhattacharya, in round portraits |
 | 5 | **The Performer** | charcoal | Live concert photo, stage photo, *"A graceful voice and captivating stage presence."*, and a list of notable performances |
-| 6 | **Music**: *Music, in moments.* | beige | A live video and two recordings, all with the same dark-brown player controls |
+| 6 | **Music**: *Music, in moments.* | beige | A live Instagram reel (loads only when played) and two recordings in dark-brown audio players |
 | 7 | **A musical journey** | aubergine | Seven traditions, from Ghazal to Indian folk |
 | 8 | **Bio & Press Kit** | ivory | Download links for her one-page bio (PDF), resume (PDF) and press kit (ZIP) |
 | 9 | **Contact** | maroon | Email, phone, Instagram, Facebook |
@@ -84,7 +84,7 @@ assets/
     upbringing/             Original family photos (source files)
     performer/              Original stage photos (source files)
   music/                    MP3 recordings + background loop
-  video/                    Live performance video (H.264 MP4, ~2 Mbps) and its poster frame
+  video/                    Preview still for the Instagram reel
   downloads/                Bio PDF and press-kit ZIP linked from the Bio & Press Kit section
 
 images/                     Original photographs & artwork, kept for safekeeping
@@ -204,6 +204,7 @@ Keep **auto-renew** on in GoDaddy. If the domain lapses, the site goes offline a
 - Text contrast meets WCAG guidelines on every section colour
 - Motion is disabled for visitors who choose *reduce motion*
 - **No cookies, no trackers, no analytics, no third-party scripts.** Only the background music choice is remembered, and only in the visitor's own browser.
+- The Instagram reel in Music is shown as a local preview image; Instagram's player loads only if a visitor presses play.
 
 ---
 
